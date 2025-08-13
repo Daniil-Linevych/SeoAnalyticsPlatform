@@ -1,0 +1,1 @@
+FROM python/okteto/python-fastapi
